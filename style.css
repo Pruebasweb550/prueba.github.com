@@ -1,0 +1,287 @@
+:root {
+    --primary-gold: #dca836;
+    --dark-black: #1a1a1a;
+    --light-gray: #f4f4f4;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* --- Barra Superior --- */
+.top-header {
+    background-color: var(--dark-black);
+    color: var(--white);
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.top-left a {
+    color: #ccc;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+.top-left a i {
+    color: var(--primary-gold);
+    margin-right: 5px;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+}
+
+.social-links a {
+    color: var(--white);
+    margin-right: 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+.whatsapp-btn {
+    background-color: var(--primary-gold);
+    color: var(--dark-black);
+    padding: 6px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* --- Navegación Principal --- */
+
+.logo-img {
+    height: 80px; 
+    width: auto;  
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05); 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    padding: 0px 0;
+}
+
+.main-header {
+    background-color: var(--white);
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.logo-placeholder {
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-placeholder i {
+    color: var(--primary-gold);
+    font-size: 30px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: var(--primary-gold);
+    border-bottom: 2px solid var(--primary-gold);
+}
+
+/* --- Acciones (Buscador, Carrito, Cotizar) --- */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.action-icon {
+    color: #333;
+    font-size: 18px;
+    text-decoration: none;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: var(--dark-black);
+    color: var(--white);
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.quote-link {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    border-left: 1px solid #ddd;
+    padding-left: 20px;
+}
+
+.quote-link:hover {
+    color: var(--primary-gold);
+}
+
+
+
+/* --- Sección de Productos --- */
+.products-section {
+    padding: 60px 0;
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: var(--dark-black);
+    text-transform: uppercase;
+}
+
+.section-title h2 span {
+    color: var(--primary-gold);
+}
+
+.section-title p {
+    color: #666;
+    margin-top: 10px;
+}
+
+/* --- Grid de Productos --- */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: var(--white);
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    position: relative;
+    height: 250px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--primary-gold);
+    color: #000;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.product-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--dark-black);
+}
+
+.brand {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--dark-black);
+    margin-bottom: 20px;
+}
+
+/* --- Botón de Compra --- */
+.btn-add-cart {
+    width: 100%;
+    background-color: var(--dark-black);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.btn-add-cart:hover {
+    background-color: var(--primary-gold);
+    color: var(--dark-black);
+}
